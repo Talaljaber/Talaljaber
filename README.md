@@ -40,7 +40,7 @@ I build production software and the AI systems that run inside it: LLM-powered a
 
 | Company | Role | Since | Focus |
 |:--|:--|:--|:--|
-| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->125<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->88<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
+| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->135<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->98<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
 | <img src="https://github.com/dinelink.png" width="18" align="center"> **[DineLink](https://dinelink.org)** | Founder & CTO | Feb 2025 | AI-powered ordering and real-time kitchen sync for restaurants. Phase Two of the DITECH Incubation Hub |
 | **[Mawa3eed](https://mawa3eed.org)** | Founder | Aug 2026 | Appointment booking through a WhatsApp link, with no app or account. Piloting with 4 salons |
 | **Alfredo EdTech** | Software Engineering Intern | Aug 2026 | Internal automation tooling and an automated social media pipeline |
@@ -67,12 +67,12 @@ I build production software and the AI systems that run inside it: LLM-powered a
 ## Recent open-source contributions
 
 <!-- RECENT_PRS:START -->
-- [feat(attack): retest ledger calls out fixed & verified, drop npx hint](https://github.com/Talaljaber/Vibesafe/pull/151) <sub>Vibesafe · Nov 15</sub>
-- [test(attack): end-to-end demo flow, booth runbook, pre-warm and smoke scripts](https://github.com/Talaljaber/Vibesafe/pull/150) <sub>Vibesafe · Nov 15</sub>
-- [feat(cli): add vibesafe attack command](https://github.com/Talaljaber/Vibesafe/pull/149) <sub>Vibesafe · Nov 15</sub>
-- [feat(attack): runner, target detection and harness integration](https://github.com/Talaljaber/Vibesafe/pull/148) <sub>Vibesafe · Nov 15</sub>
-- [feat(attack): unauth-route check](https://github.com/Talaljaber/Vibesafe/pull/146) <sub>Vibesafe · Oct 30</sub>
-- [feat(attack): idor check](https://github.com/Talaljaber/Vibesafe/pull/147) <sub>Vibesafe · Oct 30</sub>
+- [feat(jina-ai): ui improvement](https://github.com/activepieces/activepieces/pull/17277) <sub>activepieces · Nov 29</sub>
+- [feat(queue): ui improvement](https://github.com/activepieces/activepieces/pull/17275) <sub>activepieces · Nov 29</sub>
+- [feat(apollo): ui improvement](https://github.com/activepieces/activepieces/pull/17274) <sub>activepieces · Nov 29</sub>
+- [feat(binance): ui improvement](https://github.com/activepieces/activepieces/pull/17273) <sub>activepieces · Nov 29</sub>
+- [feat(sendy): ui improvement](https://github.com/activepieces/activepieces/pull/17263) <sub>activepieces · Nov 29</sub>
+- [feat(socialkit): ui improvement](https://github.com/activepieces/activepieces/pull/17264) <sub>activepieces · Nov 29</sub>
 <!-- RECENT_PRS:END -->
 
 ## Activity
