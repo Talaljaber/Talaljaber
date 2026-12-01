@@ -40,7 +40,7 @@ I build production software and the AI systems that run inside it: LLM-powered a
 
 | Company | Role | Since | Focus |
 |:--|:--|:--|:--|
-| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->135<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->98<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
+| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->157<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->120<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
 | <img src="https://github.com/dinelink.png" width="18" align="center"> **[DineLink](https://dinelink.org)** | Founder & CTO | Feb 2025 | AI-powered ordering and real-time kitchen sync for restaurants. Phase Two of the DITECH Incubation Hub |
 | **[Mawa3eed](https://mawa3eed.org)** | Founder | Aug 2026 | Appointment booking through a WhatsApp link, with no app or account. Piloting with 4 salons |
 | **Alfredo EdTech** | Software Engineering Intern | Aug 2026 | Internal automation tooling and an automated social media pipeline |
@@ -67,12 +67,12 @@ I build production software and the AI systems that run inside it: LLM-powered a
 ## Recent open-source contributions
 
 <!-- RECENT_PRS:START -->
-- [feat(jina-ai): ui improvement](https://github.com/activepieces/activepieces/pull/17277) <sub>activepieces · Nov 29</sub>
-- [feat(queue): ui improvement](https://github.com/activepieces/activepieces/pull/17275) <sub>activepieces · Nov 29</sub>
-- [feat(apollo): ui improvement](https://github.com/activepieces/activepieces/pull/17274) <sub>activepieces · Nov 29</sub>
-- [feat(binance): ui improvement](https://github.com/activepieces/activepieces/pull/17273) <sub>activepieces · Nov 29</sub>
-- [feat(sendy): ui improvement](https://github.com/activepieces/activepieces/pull/17263) <sub>activepieces · Nov 29</sub>
-- [feat(socialkit): ui improvement](https://github.com/activepieces/activepieces/pull/17264) <sub>activepieces · Nov 29</sub>
+- [feat(spotify): ui improvement](https://github.com/activepieces/activepieces/pull/17476) <sub>activepieces · Nov 30</sub>
+- [feat(hume-ai): ui improvement](https://github.com/activepieces/activepieces/pull/17469) <sub>activepieces · Nov 30</sub>
+- [feat(open-phone): ui improvement](https://github.com/activepieces/activepieces/pull/17366) <sub>activepieces · Nov 30</sub>
+- [feat(greenpt): ui improvement](https://github.com/activepieces/activepieces/pull/17367) <sub>activepieces · Nov 30</sub>
+- [feat(gamma): ui improvement](https://github.com/activepieces/activepieces/pull/17365) <sub>activepieces · Nov 30</sub>
+- [feat(retune): ui improvement](https://github.com/activepieces/activepieces/pull/17364) <sub>activepieces · Nov 30</sub>
 <!-- RECENT_PRS:END -->
 
 ## Activity
