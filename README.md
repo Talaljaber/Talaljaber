@@ -40,7 +40,7 @@ I build production software and the AI systems that run inside it: LLM-powered a
 
 | Company | Role | Since | Focus |
 |:--|:--|:--|:--|
-| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->226<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->184<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
+| <img src="https://github.com/activepieces.png" width="18" align="center"> **[Activepieces](https://www.activepieces.com)** | Software Engineer | Sep 2026 | AI actions, output schemas and step UI for an open-source workflow automation platform. <!-- AP_MERGED:START -->258<!-- AP_MERGED:END --> merged pull requests across <!-- AP_PIECES:START -->213<!-- AP_PIECES:END --> integrations, including Gmail, Slack, HubSpot, OpenAI and Claude |
 | <img src="https://github.com/dinelink.png" width="18" align="center"> **[DineLink](https://dinelink.org)** | Founder & CTO | Feb 2025 | AI-powered ordering and real-time kitchen sync for restaurants. Phase Two of the DITECH Incubation Hub |
 | **[Mawa3eed](https://mawa3eed.org)** | Founder | Aug 2026 | Appointment booking through a WhatsApp link, with no app or account. Piloting with 4 salons |
 | **Alfredo EdTech** | Software Engineering Intern | Aug 2026 | Internal automation tooling and an automated social media pipeline |
@@ -67,12 +67,12 @@ I build production software and the AI systems that run inside it: LLM-powered a
 ## Recent open-source contributions
 
 <!-- RECENT_PRS:START -->
-- [feat(browserless): ui improvement](https://github.com/activepieces/activepieces/pull/17702) <sub>activepieces · Dec 5</sub>
-- [feat(google-search-console): ui improvement](https://github.com/activepieces/activepieces/pull/17673) <sub>activepieces · Dec 5</sub>
-- [feat(generatebanners): ui improvement](https://github.com/activepieces/activepieces/pull/17700) <sub>activepieces · Dec 5</sub>
-- [feat(pdfmonkey): ui improvement](https://github.com/activepieces/activepieces/pull/17671) <sub>activepieces · Dec 5</sub>
-- [feat(browse-ai): ui improvement](https://github.com/activepieces/activepieces/pull/17717) <sub>activepieces · Dec 5</sub>
-- [feat(magical-api): ui improvement](https://github.com/activepieces/activepieces/pull/17715) <sub>activepieces · Dec 5</sub>
+- [feat(microsoft-onedrive): ui improvement](https://github.com/activepieces/activepieces/pull/17866) <sub>activepieces · Dec 6</sub>
+- [feat(forms): ui improvement](https://github.com/activepieces/activepieces/pull/16941) <sub>activepieces · Dec 6</sub>
+- [feat(microsoft-outlook): ui improvement](https://github.com/activepieces/activepieces/pull/16848) <sub>activepieces · Dec 6</sub>
+- [feat(csv): ui improvement](https://github.com/activepieces/activepieces/pull/16836) <sub>activepieces · Dec 6</sub>
+- [feat(razorpay): ui improvement](https://github.com/activepieces/activepieces/pull/17473) <sub>activepieces · Dec 6</sub>
+- [feat(krisp-call): ui improvement](https://github.com/activepieces/activepieces/pull/17286) <sub>activepieces · Dec 6</sub>
 <!-- RECENT_PRS:END -->
 
 ## Activity
